@@ -32,7 +32,7 @@ class BofhBot(Plugin):
         """
         Handles the !excuse command.
         """
-        await self.client.set_typing(evt.room_id, True)
+        await self.client.set_typing(evt.room_id, timeout=300)
 
         excuse = self.get_excuse()
 
